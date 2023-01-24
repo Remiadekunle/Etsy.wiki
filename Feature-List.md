@@ -31,6 +31,12 @@
 * Logged-in users can edit their orders to change information such as shipping info or quantity.
 * Logged-in users can delete their orders by clicking a cancel button in their order page. 
 
+# Favorites
+* Logged-in users can read all of their favorites by clicking on their favorites page
+* Logged-in users can create new favorites by adding them to their favorites page
+* Logged-in users can delete their favorited items from their favorite page
+
+
 # Search
 * Logged-in users can create and read search results that filter through the product listings
 * Logged-in users can delete their search by clear their search parameters.
