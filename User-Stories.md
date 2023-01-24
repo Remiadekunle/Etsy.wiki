@@ -40,12 +40,14 @@
 
 
 # Product Listings:
+
 ## Create Products
 * As a logged-in user, I want to be able to create new products.
 * When I’m logged in,  a create products button will be visible within the navbar. 
 * This will bring up a create products modal
 * I can create and submit the products
 * So that I can create a product page for prospective customers
+
 ## Viewing Products
 * As a user, I want to be able to view all products. 
 * When I’m on the /products page:
@@ -54,17 +56,74 @@
 * When I’m on the /products/:productId page:
 * I can view the details of a product listing
 * So that I can access and interact with important information about the product.
+
 ## Updating Products
 * As a logged-in user, I want to be able to edit my products by clicking an edit button associated with the product. 
 * When I’m on the /products/:productId page:
 * An edit server product will be available on the product detail page.
 * I can click "Edit" to make permanent changes
 * So that I can fix the mistakes in my products or update product information. 
+
 ## Deleting Products
 * As a logged-in user, I want to be able to delete my products by clicking a delete button associated with the product. 
 * When I’m on the /products/:productId page:
 * I can click the delete button to permanently delete my products.
 * So that I can remove outdated or unnecessary products when I need to. 
+
+# Orders:
+## Create Orders
+* As a logged-in user, I want to be able to create orders.
+* When I’m on the /shopping page:
+* A place order button is available on the cart page.
+* Upon clicking the button, an order will be created and added to my order history
+* So that I may purchase products that I find interesting.  
+
+## Read Orders
+* As a logged-in user, I want to be able to view my orders.
+* When I’m on the /orders page:
+* I can view all the orders I have placed
+* So that I can keep track of all the products that I have bought. 
+
+## Update Orders
+* As a logged-in user, I want to be able to edit my orders.
+* When I’m on the /orders/orderId page:
+* An edit order button will be available next to the order
+* Upon clicking the button, an edit modal will appear with instructions updating order information
+* So that I may change the details of orders that I have currently placed. 
+
+## Delete Orders
+* As a logged-in user, I want to be able to cancel my orders.
+* When I’m on the /orders/orderId page:
+* A cancel order button will be available next to the order
+* Upon clicking the button, a delete modal will appear with instructions for canceling
+* So that I may delete any orders that have become unnecessary. 
+
+
+# Cart:
+## Read Cart
+* As a logged-in user, I want to view the contents of my shopping cart.
+* When I’m on the /shopping-cart page:
+* I can view all the items in my cart in an intuitive layout
+* So that I may interact with all the items I’m interested in purchasing. 
+
+## Create cart
+* As a logged-in user, I want to create a shopping cart by adding items to it.
+* When I’m on the /products/productId page:
+* I can add an item to my cart to create a shopping cart
+
+## Update Cart
+* As a logged-in user, I want to edit a shopping cart by changing the items/quantity in the shopping cart.
+* When I’m on the /shopping-cart page:
+* I can change the details of the items I plan on purchasing.
+
+## Delete Cart
+* As a logged-in user, I want to delete e a shopping cart by placing an order or removing all items.
+* When I’m on the /shopping-cart page:
+* A place order button is available.
+* Upon clicking the button, an order will be created and added to my order history
+* So that I may purchase products that I find interesting.  
+* A delete item button is also available 
+* So that I can delete items I no longer want.
 
 
 # Comments / Review:
