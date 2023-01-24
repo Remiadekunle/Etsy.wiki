@@ -12,13 +12,6 @@
 * Logged-in users can edit their own product information.
 * Logged-in users can delete products if they are the owner of the server.
 
-# Review
-
-* Logged-in users can create reviews/comments under product listings.
-* Users can view the comments of a product listing.
-* Logged-in users can only edit their reviews/comments.
-* Logged-in users can only delete their reviews/comments
-
 # Shopping Cart
 * Logged-in users can create shopping carts.
 * Logged-in users can view the contents of their shopping cart.
@@ -30,6 +23,12 @@
 * Logged-in users can read their orders by clicking on their order page.
 * Logged-in users can edit their orders to change information such as shipping info or quantity.
 * Logged-in users can delete their orders by clicking a cancel button in their order page. 
+
+# Review
+* Logged-in users can create reviews/comments under product listings.
+* Users can view the comments of a product listing.
+* Logged-in users can only edit their reviews/comments.
+* Logged-in users can only delete their reviews/comments
 
 # Favorites
 * Logged-in users can read all of their favorites by clicking on their favorites page
