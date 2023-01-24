@@ -1,42 +1,42 @@
 # Sign Up
 
-As a User, I would like to create an account so I can have access to the website’s functionalities.
-A button with the label sign-up appears in the top-left of the navigation bar 
-The user will be redirected to the signup page upon clicking the button. 	
-As the user, I would like to be able to enter my username, email, and password on an intuitive form
-So that I can access the core features of the site, such as creating products and comments. 
-Upon submission, I would like to be logged in
-When Invalid data is entered:
- The form will display any error validations I failed to pass
-So that I may correct them with valid data entries.
+* As a User, I would like to create an account so I can have access to the website’s functionalities.
+* A button with the label sign-up appears in the top-left of the navigation bar 
+* The user will be redirected to the signup page upon clicking the button. 	
+* As the user, I would like to be able to enter my username, email, and password on an intuitive form
+* * So that I can access the core features of the site, such as creating products and comments. 
+* * * Upon submission, I would like to be logged in
+* When Invalid data is entered:
+* * The form will display any error validations I failed to pass
+* * * So that I may correct them with valid data entries.
 
 # Log In
  
-As a registered and unauthorized user, I would like to log in with my valid credentials and gain access to the site’s functionalities via a log-in button located in the top-left of the navigation bar. 
-Upon clicking the button, the user is redirected to the login page.
-When I’m on the /login page:
-I would like to be able to enter my email and password on an intuitive form
-So that I may gain authorization.
-After entering valid credentials, I would like the website to log me in 
-So that I can access the site’s functionality
-When Invalid data is entered:
- The form will display any error validations I failed to pass
-So that I may correct them with valid data entries.
+* As a registered and unauthorized user, I would like to log in with my valid credentials and gain access to the site’s functionalities via a log-in button located in the top-left of the navigation bar. 
+* Upon clicking the button, the user is redirected to the login page.
+* When I’m on the /login page:
+* I would like to be able to enter my email and password on an intuitive form
+* So that I may gain authorization.
+* After entering valid credentials, I would like the website to log me in 
+* So that I can access the site’s functionality
+* When Invalid data is entered:
+* The form will display any error validations I failed to pass
+* So that I may correct them with valid data entries.
 
 # Demo User
 
-As a new visitor to the site, I would like an easy-to-find button either in the log-in/sign-up pages or in the navigation bar that allows me to visit the site as a guest without signing up or logging in
-Upon clicking the demo user button:
-The user is sign-in on a demo account with full functionality:
-So that I can test the site’s features and functionality without needing to stop and enter credentials
+* As a new visitor to the site, I would like an easy-to-find button either in the log-in/sign-up pages or in the navigation bar that allows me to visit the site as a guest without signing up or logging in
+* * Upon clicking the demo user button:
+* * The user is sign-in on a demo account with full functionality:
+* * * So that I can test the site’s features and functionality without needing to stop and enter credentials
 
 # Logout
 
-As a logged-in user, I want an easily accessible logout button on the navigation bar
-While on any page of the site:
-I can log out of my account and be redirected to the splash home page
-When refreshing the page or traveling to other pages
-I will not appear to be logged in 
+* As a logged-in user, I want an easily accessible logout button on the navigation bar
+* * While on any page of the site:
+* * * I can log out of my account and be redirected to the splash home page
+* * When refreshing the page or traveling to other pages
+* * * I will not appear to be logged in 
 
 
 # Product Listings:
