@@ -70,6 +70,32 @@
 * I can click the delete button to permanently delete my products.
 * So that I can remove outdated or unnecessary products when I need to. 
 
+# Cart:
+## Read Cart
+* As a logged-in user, I want to view the contents of my shopping cart.
+* When I’m on the /shopping-cart page:
+* I can view all the items in my cart in an intuitive layout
+* So that I may interact with all the items I’m interested in purchasing. 
+
+## Create cart
+* As a logged-in user, I want to create a shopping cart by adding items to it.
+* When I’m on the /products/productId page:
+* I can add an item to my cart to create a shopping cart
+
+## Update Cart
+* As a logged-in user, I want to edit a shopping cart by changing the items/quantity in the shopping cart.
+* When I’m on the /shopping-cart page:
+* I can change the details of the items I plan on purchasing.
+
+## Delete Cart
+* As a logged-in user, I want to delete e a shopping cart by placing an order or removing all items.
+* When I’m on the /shopping-cart page:
+* A place order button is available.
+* Upon clicking the button, an order will be created and added to my order history
+* So that I may purchase products that I find interesting.  
+* A delete item button is also available 
+* So that I can delete items I no longer want.
+
 # Orders:
 ## Create Orders
 * As a logged-in user, I want to be able to create orders.
@@ -98,32 +124,6 @@
 * Upon clicking the button, a delete modal will appear with instructions for canceling
 * So that I may delete any orders that have become unnecessary. 
 
-
-# Cart:
-## Read Cart
-* As a logged-in user, I want to view the contents of my shopping cart.
-* When I’m on the /shopping-cart page:
-* I can view all the items in my cart in an intuitive layout
-* So that I may interact with all the items I’m interested in purchasing. 
-
-## Create cart
-* As a logged-in user, I want to create a shopping cart by adding items to it.
-* When I’m on the /products/productId page:
-* I can add an item to my cart to create a shopping cart
-
-## Update Cart
-* As a logged-in user, I want to edit a shopping cart by changing the items/quantity in the shopping cart.
-* When I’m on the /shopping-cart page:
-* I can change the details of the items I plan on purchasing.
-
-## Delete Cart
-* As a logged-in user, I want to delete e a shopping cart by placing an order or removing all items.
-* When I’m on the /shopping-cart page:
-* A place order button is available.
-* Upon clicking the button, an order will be created and added to my order history
-* So that I may purchase products that I find interesting.  
-* A delete item button is also available 
-* So that I can delete items I no longer want.
 
 
 # Comments / Review:
